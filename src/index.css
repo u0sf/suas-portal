@@ -1,0 +1,286 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Inter:Regular";
+  src: url("https://static.figma.com/font/Inter_1") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Inter:Medium";
+  src: url("https://static.figma.com/font/Inter_1") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+}
+@font-face {
+  font-family: "Inter:Semi Bold";
+  src: url("https://static.figma.com/font/Inter_1") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+}
+@font-face {
+  font-family: "Inter:Bold";
+  src: url("https://static.figma.com/font/Inter_1") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+}
+@font-face {
+  font-family: "Noto Sans Math:Regular";
+  src: url("https://static.figma.com/font/NotoSansMath-Regular_1") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Noto Sans Symbols2:Regular";
+  src: url("https://static.figma.com/font/NotoSansSymbols2-Regular_5") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Noto Sans Symbols:Regular";
+  src: url("https://static.figma.com/font/NotoSansSymbols-VF_2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Noto Sans Symbols:SemiBold";
+  src: url("https://static.figma.com/font/NotoSansSymbols-VF_2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+}
+@font-face {
+  font-family: "Noto Sans:Regular";
+  src: url("https://static.figma.com/font/NotoSans-VF_3") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Noto Sans:SemiBold";
+  src: url("https://static.figma.com/font/NotoSans-VF_3") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+}
+
+@layer base {
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    min-width: 320px;
+    min-height: 100dvh;
+    background: #f4f5f7;
+    color: #182230;
+    font-family: "Inter:Regular", Inter, ui-sans-serif, system-ui, sans-serif;
+  }
+  button,
+  input,
+  select {
+    font-family: inherit;
+  }
+  button {
+    cursor: pointer;
+  }
+  small {
+    color: #667085;
+    font-size: 11px;
+  }
+}
+
+.font-medium {
+  font-family: "Inter:Medium", Inter, sans-serif;
+}
+.font-semibold {
+  font-family: "Inter:Semi Bold", Inter, sans-serif;
+}
+.font-bold {
+  font-family: "Inter:Bold", Inter, sans-serif;
+}
+
+.primary-btn {
+  min-height: 44px;
+  border-radius: 8px;
+  background: #8e1b24;
+  padding: 0 18px;
+  color: #fff;
+  font-family: "Inter:Semi Bold", Inter, sans-serif;
+  font-size: 13px;
+  transition:
+    background 0.18s ease,
+    transform 0.18s ease;
+}
+.primary-btn:hover {
+  background: #74161d;
+}
+.primary-btn:active {
+  transform: translateY(1px);
+}
+.secondary-btn {
+  min-height: 44px;
+  border: 1px solid #e0e3e8;
+  border-radius: 8px;
+  background: #fff;
+  padding: 0 18px;
+  color: #344054;
+  font-family: "Inter:Semi Bold", Inter, sans-serif;
+  font-size: 13px;
+}
+.student-stat {
+  height: 88px;
+  border-radius: 12px;
+  background: white;
+  padding: 10px 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+.student-stat p {
+  font-size: 11px;
+  color: #667085;
+}
+.student-stat strong {
+  display: block;
+  margin-top: 2px;
+  font-family: "Inter:Bold";
+  font-size: 26px;
+  line-height: 1.2;
+}
+.student-stat small {
+  display: block;
+  margin-top: 2px;
+  font-size: 9px;
+}
+.sim-btn {
+  min-height: 32px;
+  border-radius: 7px;
+  background: #fee2e2;
+  color: #b91c1c;
+  font-family: "Inter:Semi Bold";
+  font-size: 9px;
+}
+.sim-btn.success {
+  background: #dcfce7;
+  color: #15803d;
+}
+.panel {
+  border: 1px solid #eceef2;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.025);
+}
+.panel-heading {
+  display: flex;
+  min-height: 66px;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eceef2;
+  padding: 0 20px;
+}
+.panel-heading h2 {
+  font-family: "Inter:Semi Bold";
+  font-size: 15px;
+}
+.panel-heading span {
+  color: #667085;
+  font-size: 11px;
+}
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 12px;
+}
+.data-table th {
+  height: 48px;
+  background: #fafbfc;
+  padding: 0 20px;
+  color: #667085;
+  font-family: "Inter:Semi Bold";
+  font-size: 10px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.data-table td {
+  height: 68px;
+  border-top: 1px solid #eef0f3;
+  padding: 10px 20px;
+}
+.data-table td p {
+  color: #667085;
+  font-size: 10px;
+}
+.role-pill {
+  border-radius: 999px;
+  background: #f4f5f7;
+  padding: 6px 10px;
+  font-size: 10px;
+  font-family: "Inter:Semi Bold";
+}
+.status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: #98a2b3;
+}
+.status-dot.active {
+  background: #16a34a;
+}
+.toggle {
+  position: relative;
+  width: 38px;
+  height: 22px;
+  border-radius: 99px;
+  background: #d0d5dd;
+  transition: 0.2s;
+}
+.toggle span {
+  position: absolute;
+  left: 3px;
+  top: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: white;
+  transition: 0.2s;
+}
+.toggle.on {
+  background: #16a34a;
+}
+.toggle.on span {
+  transform: translateX(16px);
+}
+.admin-action {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #eceef2;
+  border-radius: 10px;
+  padding: 14px;
+  text-align: left;
+  color: #8e1b24;
+  transition: background 0.18s;
+}
+.admin-action:hover {
+  background: #fdf8f8;
+}
+.admin-action b {
+  display: block;
+  color: #182230;
+  font-size: 12px;
+}
+.admin-action small {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+}
+
+@media (max-width: 900px) {
+  aside {
+    width: 210px !important;
+  }
+  aside + div {
+    margin-left: 210px !important;
+  }
+  aside + div main {
+    padding: 24px !important;
+  }
+}
